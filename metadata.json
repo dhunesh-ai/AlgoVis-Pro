@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Algorithm Performance Analysis \u0026 Visualization",
+  "description": "Interactive Capstone Project for analyzing and visualizing the performance of key sorting and searching algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
